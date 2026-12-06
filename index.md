@@ -47,7 +47,7 @@ layout: page
       <label><span>Email: </span><input name="email" required type="email" class="input-field"></label>
       <label><span>Social Media/Homepage (optional): </span><input name="homepage" type="text" class="input-field"></label>
       <label><span>GitHub (optional): </span><input name="github" type="text" class="input-field"></label>
-      <label><span>About You:</span></label>
+      <label><span>About You (and what you want to get out of the community - no links please or you'll hit a spam filter!):</span></label>
       <textarea required name="about" placeholder="Tell us a bit about yourself!" class="textarea-field"></textarea>
       <label><span>&nbsp;</span><input type="checkbox" name="coc" required  class="input-field"> I agree to the <a href="/coc.html">Code of Conduct</a></label>
       <input type="hidden" name="redirect_uri" value="http://lgbtq.technology/postsignup.html">
